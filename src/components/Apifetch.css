@@ -1,0 +1,22 @@
+
+
+*{
+    background-color: black;
+     color: white;
+     border: 5px solid rgb(0, 0, 0);
+}
+
+.imgg {
+    transition: transform 0.3s ease, filter 0.3s ease;
+    border-radius: 8px;
+}
+
+.imgg:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+    cursor: pointer;
+}
+.maindiv{
+    display: flex;
+    flex-wrap: wrap;
+}
